@@ -1,22 +1,78 @@
 <!DOCTYPE html>
-<html lang="uk">
-
+<html lang="en">
 <head>
-	<title>My first web page! Welcome!</title>
-	<link rel="stylesheet" href="./css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cybersecurity Principles | Secure by Design</title>
+  <link rel="stylesheet" href="./css/style.css" />
 </head>
-
 <body>
-	<h1>Заголовок сторінки</h1>
-	<h2>Ласкаво просимо</h2>
-	<p><strong>Це приклад використання HTML</strong> елементів для стуктурування вебсторінки</p><br><br>
-	<p><span>Приклад використання span: </span>текст всередені буде виділено</p>
-	<p>Це новий рядок, доданий за допомогою елемента br</p>
-	<hr style="height:2px; background-color:black">
-	<p>Горизонтальна лінія розділяє контент</p>
-	<a href="https://ukr.net" target="_blank">Перейти за посилання</a>
-	<p>©2024Всі права захищено</p>
+  <header class="hero">
+    <nav class="nav container">
+      <div class="brand">CyberShield</div>
+      <a class="nav-cta" href="#principles">Explore Principles</a>
+    </nav>
 
+    <div class="hero-content container">
+      <p class="eyebrow">Cybersecurity Fundamentals</p>
+      <h1>Build Trust with Strong Cybersecurity Principles</h1>
+      <p class="subtitle">
+        Learn the essential practices that protect systems, data, and people from modern cyber threats.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#principles">Start Learning</a>
+        <a class="btn btn-secondary" href="#checklist">Get the Checklist</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="principles" class="section container">
+      <h2>Core Cybersecurity Principles</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Confidentiality</h3>
+          <p>Ensure sensitive information is accessed only by authorized users through encryption and strict access controls.</p>
+        </article>
+        <article class="card">
+          <h3>Integrity</h3>
+          <p>Protect data from unauthorized modification by using checksums, logging, and secure change management.</p>
+        </article>
+        <article class="card">
+          <h3>Availability</h3>
+          <p>Keep critical services online using redundancy, backups, and resilience planning.</p>
+        </article>
+        <article class="card">
+          <h3>Least Privilege</h3>
+          <p>Grant users and applications only the permissions needed to perform their tasks.</p>
+        </article>
+        <article class="card">
+          <h3>Defense in Depth</h3>
+          <p>Layer safeguards—network controls, endpoint protection, and monitoring—to reduce single points of failure.</p>
+        </article>
+        <article class="card">
+          <h3>Continuous Improvement</h3>
+          <p>Regularly assess risks, patch vulnerabilities, and train teams to stay ahead of emerging threats.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="checklist" class="section section-accent">
+      <div class="container checklist">
+        <h2>Quick Security Checklist</h2>
+        <ul>
+          <li>Use multi-factor authentication across all critical accounts.</li>
+          <li>Apply security updates and patches without delay.</li>
+          <li>Back up important data and test recovery procedures.</li>
+          <li>Educate employees to recognize phishing and social engineering.</li>
+        </ul>
+        <a class="btn btn-primary" href="#">Download Free Guide</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 CyberShield. Security starts with awareness.</p>
+  </footer>
 </body>
-
 </html>
